@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.12.9 on win32)" generated="2025-10-30T10:07:40.769032" rpa="false" schemaversion="5">
+<suite id="s1" name="Test" source="C:\Workspace\demoRobot\Test">
+<suite id="s1-s1" name="itemsComparition" source="C:\Workspace\demoRobot\Test\itemsComparition.robot">
+<test id="s1-s1-t1" name="Comparation test" line="11">
+<kw name="Store page is loaded" owner="common">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-10-30T10:07:42.229940" level="INFO">Opening browser 'Chrome' to base url 'https://opencart.abstracta.us/index.php?route=common/home'.</msg>
+<msg time="2025-10-30T10:07:49.226797" level="INFO">✅ Logo embebido en Results\report.html</msg>
+<msg time="2025-10-30T10:07:51.090694" level="INFO">✅ Logo embebido en Results\log.html</msg>
+<errors>
+<msg time="2025-10-30T10:07:48.370102" level="ERROR">Execution stopped by user.</msg>
+</errors>
+</robot>
